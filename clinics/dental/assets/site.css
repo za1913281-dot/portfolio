@@ -173,6 +173,9 @@ footer .fbrand b{color:var(--text);font-size:13.5px;font-weight:900;display:bloc
 .rights{margin-top:18px;padding-top:13px;border-top:1px solid var(--line2);font-size:10.5px;
   color:#8d857a;font-weight:800;text-align:center}
 .credit{font-size:9.5px;color:#6f6961;text-align:center;margin-top:6px;line-height:1.6}
-.fab{position:fixed;inset-inline-start:14px;bottom:14px;z-index:50;display:inline-flex;align-items:center;
-  gap:7px;background:var(--wa);color:#06240f;font-weight:900;font-size:12px;padding:9px 14px;
-  border-radius:999px;box-shadow:0 14px 30px -12px rgba(0,0,0,.8)}
+.fab{position:fixed;inset-inline-end:16px;inset-inline-start:auto;bottom:16px;z-index:50;
+  display:inline-flex;align-items:center;gap:6px;background:var(--wa);color:#06240f;font-weight:900;
+  font-size:11px;padding:7px 12px;border-radius:999px;opacity:.94;
+  box-shadow:0 12px 26px -14px rgba(0,0,0,.85)}
+.fab:hover{opacity:1}
+@media(max-width:760px){.fab{display:none}}
