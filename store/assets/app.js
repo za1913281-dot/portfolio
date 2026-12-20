@@ -53,7 +53,7 @@
     return '<a class="card" href="product.html?id=' + p.id + '">' +
       coverHTML(p) +
       '<div class="cb"><h3>' + p.name + '</h3><p>' + p.desc + '</p>' +
-      '<div class="price-row"><div class="price">' + money(p.price) + ' <small>ج.م</small></div>' +
+      '<div class="price-row"><div class="price">' + money(p.price) + ' <small>ج.م · تجريبي</small></div>' +
       '<button class="add" type="button" data-add="' + p.id + '" aria-label="أضف للسلة">' + PLUS + '</button></div>' +
       '</div></a>';
   }
@@ -160,8 +160,8 @@
       }).join('');
       var total = c.reduce(function (s, it) { var p = find(it.id); return s + (p ? p.price * it.qty : 0); }, 0);
       sum.innerHTML = '<div class="totals"><div class="row"><span>عدد الخدمات</span><span>' + count() + '</span></div>' +
-        '<div class="row big"><span>الإجمالي</span><span>' + money(total) + ' ج.م</span></div>' +
-        '<p class="note" style="margin-bottom:12px">الإجمالي تجريبي للعرض. الطلب الحقيقي بيتحدد بعد ما نتكلم في التفاصيل.</p>' +
+        '<div class="row big"><span>الإجمالي (تجريبي)</span><span>' + money(total) + ' ج.م</span></div>' +
+        '<p class="note" style="margin-bottom:12px">الإجمالي تجريبي للعرض. الطلب الحقيقي بيتحدد بعد ما نتكلم في التفاصيل — واتساب 01005703783.</p>' +
         '<a class="btn btn-gold btn-block" href="checkout.html">إتمام الطلب</a>' +
         '<a class="btn btn-ghost btn-block" href="index.html" style="margin-top:8px">كمّل تسوق</a></div>';
     }
@@ -196,7 +196,8 @@
       var p = find(it.id); if (!p) return '';
       return '<div class="row"><span>' + p.name + ' × ' + it.qty + '</span><span>' + money(p.price * it.qty) + ' ج.م</span></div>';
     }).join('') +
-      '<div class="row big"><span>الإجمالي</span><span>' + money(total) + ' ج.م</span></div>';
+      '<div class="row big"><span>الإجمالي (تجريبي)</span><span>' + money(total) + ' ج.م</span></div>' +
+      '<p class="note" style="margin-top:10px">المبلغ ده تجريبي للعرض — مفيش أي دفع حقيقي.</p>';
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
@@ -206,10 +207,11 @@
       var ref = 'ABK-' + String(Date.now()).slice(-6);
       setCart([]);
       main.innerHTML = '<div class="ok-panel"><div class="tick">' + CHECK + '</div>' +
-        '<b>تم إنشاء الطلب (عرض تجريبي)</b>' +
-        '<p>ده متجر عرض: الطلب ما اتبعتش لأي حد، ومفيش أي دفع اتحصل. في الشغل الحقيقي بتوصل الطلبات على لوحة إدارة وتتابعها من هناك.</p>' +
-        '<div class="ref">' + ref + '</div><br>' +
-        '<a class="btn btn-gold" href="index.html">رجوع للمتجر</a></div>';
+        '<b>العرض خلص — مفيش طلب حقيقي اتعمل</b>' +
+        '<p>ده متجر عرض: مفيش أي طلب اتبعت لأي حد، ومفيش أي مبلغ اتحصل، ومفيش رقم طلب حقيقي. ' +
+        'لو عايز تنفّذ الخدمة فعلاً، كلّمني على واتساب <b style="display:inline;font-size:inherit">01005703783</b> وأنا أرد عليك بنفسي.</p>' +
+        '<a class="btn btn-gold" href="https://wa.me/201005703783" rel="noopener">كلّمني على واتساب — 01005703783</a>' +
+        '<a class="btn btn-ghost" href="index.html" style="margin-top:8px">رجوع للمتجر</a></div>';
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
   }
