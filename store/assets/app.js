@@ -78,7 +78,7 @@
         return okCat && okQ;
       });
       grid.innerHTML = list.length ? list.map(cardHTML).join('') :
-        '<div class="empty" style="grid-column:1/-1"><b>مفيش نتايج</b><p>جرّب كلمة تانية أو صنف تاني.</p></div>';
+        '<div class="empty" style="grid-column:1/-1"><b>مفيش نتائج</b><p>جرّب كلمة تانية أو صنف تاني.</p></div>';
       if (countEl) countEl.textContent = list.length + ' خدمة';
     }
 
@@ -106,7 +106,7 @@
     var root = document.getElementById('pd');
     if (!p) {
       root.innerHTML = '<div class="empty" style="grid-column:1/-1"><b>الخدمة مش موجودة</b>' +
-        '<p>يمكن اللينك قديم. ارجع للمتجر واختار من القايمة.</p>' +
+        '<p>يمكن اللينك قديم. ارجع للمتجر واختار من القائمة.</p>' +
         '<a class="btn btn-gold" href="index.html">رجوع للمتجر</a></div>';
       return;
     }

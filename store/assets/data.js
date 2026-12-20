@@ -1,5 +1,5 @@
 /* Abu Kayan Store · demo catalogue.
-   NOTE: this is a demo storefront. Products are Ziad's real service lines;
+   NOTE: this is a demo storefront. Products are Abu Kayan's real service lines;
    the prices are demo values shown for layout only. */
 const CATS = [
   {id:'all',    label:'الكل'},
@@ -29,7 +29,7 @@ const PRODUCTS = [
     id:'site-one', name:'موقع تعريفي · صفحة واحدة', cat:'sites', catLabel:'مواقع',
     price:2500, icon:'layout', c1:'#7dd3fc', c2:'#1e3a8a',
     desc:'صفحة واحدة تعريفية بالبزنس: شغلك وصورك وطرق التواصل في مكان واحد.',
-    bullets:['تصميم مخصص على مقاس البزنس','يشتغل مظبوط على الموبايل','زر واتساب واتصال مباشر','تسليم على لينك جاهز يفتحه أي حد']
+    bullets:['تصميم مخصص على مقاس البزنس','يشتغل مضبوط على الموبايل','زر واتساب واتصال مباشر','تسليم على لينك جاهز يفتحه أي حد']
   },
   {
     id:'site-multi', name:'موقع متعدد الصفحات', cat:'sites', catLabel:'مواقع',
